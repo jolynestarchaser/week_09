@@ -10,9 +10,15 @@ export default function Home() {
   return (
     <div className="text-center">
       <h1 className="font-bold mb-4 text-4xl">Home Page</h1>
-      <button onClick={handleNavigate} 
-      className="bg-amber-400 hover:bg-green-400 p-4 rounded-3xl">Go to About</button>
+      <button
+        onClick={handleNavigate}
+        className="bg-amber-400 hover:bg-green-400 p-4 rounded-3xl"
+      >
+        Go to About
+      </button>
       <Link to="/about">Go to About</Link>
+      <Link to="/products">Go to products</Link>
+      <Link to="/docs">Go to docs</Link>
     </div>
   );
 }
